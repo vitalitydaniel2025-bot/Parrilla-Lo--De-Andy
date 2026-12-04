@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parrilla Lo De Andy · Av. Acoyte 961, Caballito</title>
+<meta name="description" content="Parrilla de barrio al carbón atendida por su dueño, frente a Parque Centenario. Salón, take away y delivery por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { carbon:'#12100E', humo:'#1E1A17', crema:'#F7F3EB', brasa:'#E05A2B', oro:'#D49A3A' },
+  fontFamily: { titulo:['Oswald','sans-serif'], cuerpo:['Inter','sans-serif'] }
+}}}
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',sans-serif;background:#12100E;color:#F7F3EB}
+  .img-fb{background:linear-gradient(135deg,#2a1d15,#E05A2B33)}
+  .reveal{opacity:0;transform:translateY(24px);transition:all .7s ease}
+  .reveal.show{opacity:1;transform:none}
+</style>
+</head>
+<body class="antialiased">
+<!-- NAVBAR -->
+<header id="nav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#inicio" class="font-titulo text-xl tracking-wider font-bold">LO DE ANDY <span class="text-brasa">·</span> <span class="text-oro font-medium">Parrilla</span></a>
+    <nav class="hidden md:flex gap-7 text-sm font-medium text-crema/80">
+      <a href="#cortes" class="hover:text-brasa transition">Cortes y Parrilla</a>
+      <a href="#sandwiches" class="hover:text-brasa transition">Sándwiches</a>
+      <a href="#local" class="hover:text-brasa transition">El Local</a>
+      <a href="#ubicacion" class="hover:text-brasa transition">Ubicación</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="https://wa.me/5491154685794?text=Hola%20Andy,%20quiero%20hacer%20un%20pedido%20/%20reserva" target="_blank" rel="noopener" class="hidden sm:inline-block bg-brasa hover:bg-oro text-carbon font-semibold text-sm px-5 py-2 rounded-full transition">Pedir o Reservar</a>
+      <button id="burger" aria-label="Menú" class="md:hidden p-2">
+        <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h20M3 13h20M3 19h20"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobmenu" class="hidden md:hidden bg-carbon/95 backdrop-blur px-5 pb-5 text-center space-y-3 font-medium">
+    <a href="#cortes" class="block py-2">Cortes y Parrilla</a>
+    <a href="#sandwiches" class="block py-2">Sándwiches</a>
+    <a href="#local" class="block py-2">El Local</a>
+    <a href="#ubicacion" class="block py-2">Ubicación</a>
+    <a href="https://wa.me/5491154685794?text=Hola%20Andy,%20quiero%20hacer%20un%20pedido%20/%20reserva" class="block bg-brasa text-carbon font-semibold py-3 rounded-full">Pedir o Reservar</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="inicio" class="relative min-h-screen flex items-center pt-20 overflow-hidden img-fb">
+  <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1800&q=80" alt="Cortes de carne a las brasas" class="absolute inset-0 w-full h-full object-cover" onerror="this.remove()">
+  <div class="absolute inset-0 bg-gradient-to-r from-carbon via-carbon/85 to-carbon/40"></div>
+  <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-carbon to-transparent"></div>
+  <div class="relative max-w-6xl mx-auto px-5 py-16">
+    <span class="inline-block text-[11px] sm:text-xs tracking-[.2em] font-semibold text-oro border border-oro/50 rounded-full px-4 py-2 mb-6">AV. ACOYTE 961 · CABALLITO · A PASOS DE PARQUE CENTENARIO</span>
+    <h1 class="font-titulo font-bold uppercase leading-[.95] text-5xl sm:text-7xl lg:text-8xl max-w-3xl">Fuego real, <span class="text-brasa">cortes tiernos</span> y atención de dueño.</h1>
+    <p class="mt-6 text-lg sm:text-xl text-crema/80 max-w-xl">La parrilla de barrio de Caballito para comer al paso, llevar a casa o sentarse a disfrutar sin vueltas.</p>
+    <div class="mt-9 flex flex-wrap gap-4">
+      <a href="https://wa.me/5491154685794?text=Hola%20Andy,%20quiero%20hacer%20un%20pedido%20/%20reserva" target="_blank" rel="noopener" class="bg-brasa hover:bg-oro text-carbon font-bold px-8 py-4 rounded-full transition shadow-lg shadow-brasa/30">Pedir por WhatsApp</a>
+      <a href="#cortes" class="border border-crema/40 hover:border-oro hover:text-oro font-semibold px-8 py-4 rounded-full transition">Ver la parrilla</a>
+    </div>
+  </div>
+</section>
+
+<!-- CORTES -->
+<section id="cortes" class="bg-carbon py-20 sm:py-28">
+  <div class="max-w-6xl mx-auto px-5">
+    <p class="text-brasa font-semibold tracking-[.2em] text-xs mb-3 reveal">LA CARTA</p>
+    <h2 class="font-titulo font-bold uppercase text-4xl sm:text-6xl reveal">Lo que sale de las brasas</h2>
+    <div class="mt-12 grid sm:grid-cols-2 gap-6">
+      <article class="reveal bg-humo rounded-2xl overflow-hidden border border-white/5 hover:border-brasa/60 transition group">
+        <div class="h-56 img-fb overflow-hidden"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=80" alt="Parrillada al carbón" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.remove()"></div>
+        <div class="p-6">
+          <h3 class="font-titulo text-2xl uppercase text-oro">Parrillada para Compartir</h3>
+          <p class="mt-2 text-crema/70">Asado de tira, vacío, bondiola, chorizo bombón, morcilla y achuras al carbón.</p>
+          <a href="https://wa.me/5491154685794?text=Hola%20Andy,%20quiero%20consultar%20por%20la%20parrillada" target="_blank" rel="noopener" class="inline-block mt-5 text-sm font-semibold text-brasa hover:text-oro">Consultar precio →</a>
+        </div>
+      </article>
+      <article class="reveal bg-humo rounded-2xl overflow-hidden border border-white/5 hover:border-brasa/60 transition group">
+        <div class="h-56 img-fb overflow-hidden"><img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80" alt="Bife a la parrilla con papas fritas" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.remove()"></div>
+        <div class="p-6">
+          <h3 class="font-titulo text-2xl uppercase text-oro">Ojo de Bife / Bife de Chorizo</h3>
+          <p class="mt-2 text-crema/70">Punto exacto a elección con guarnición de papas fritas caseras o ensalada mixta.</p>
+          <a href="https://wa.me/5491154685794?text=Hola%20Andy,%20quiero%20consultar%20por%20los%20bifes" target="_blank" rel="noopener" class="inline-block mt-5 text-sm font-semibold text-brasa hover:text-oro">Consultar precio →</a>
+        </div>
+      </article>
+      <article id="sandwiches" class="reveal bg-humo rounded-2xl overflow-hidden border border-white/5 hover:border-brasa/60 transition group">
+        <div class="h-56 img-fb overflow-hidden"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80" alt="Sándwich de parrilla" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.remove()"></div>
+        <div class="p-6">
+          <h3 class="font-titulo text-2xl uppercase text-oro">Sándwiches de Parrilla</h3>
+          <p class="mt-2 text-crema/70">Choripán completo, bondiola desmenuzada y sándwich de vacío en pan crocante con chimichurri casero.</p>
+          <a href="https://wa.me/5491154685794?text=Hola%20Andy,%20quiero%20consultar%20por%20los%20sandwiches" target="_blank" rel="noopener" class="inline-block mt-5 text-sm font-semibold text-brasa hover:text-oro">Consultar precio →</a>
+        </div>
+      </article>
+      <article class="reveal bg-humo rounded-2xl overflow-hidden border border-white/5 hover:border-brasa/60 transition group">
+        <div class="h-56 img-fb overflow-hidden"><img src="https://images.unsplash.com/photo-1618164436241-4473940d1f5c?auto=format&fit=crop&w=900&q=80" alt="Provoleta a la parrilla" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.remove()"></div>
+        <div class="p-6">
+          <h3 class="font-titulo text-2xl uppercase text-oro">Provoleta Especial</h3>
+          <p class="mt-2 text-crema/70">Crocante por fuera, fundida por dentro, con orégano y ají molido.</p>
+          <a href="https://wa.me/5491154685794?text=Hola%20Andy,%20quiero%20consultar%20por%20la%20provoleta" target="_blank" rel="noopener" class="inline-block mt-5 text-sm font-semibold text-brasa hover:text-oro">Consultar precio →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUÉ -->
+<section id="local" class="bg-crema text-carbon py-20 sm:py-28">
+  <div class="max-w-6xl mx-auto px-5">
+    <p class="text-brasa font-semibold tracking-[.2em] text-xs mb-3 reveal">EL LOCAL</p>
+    <h2 class="font-titulo font-bold uppercase text-4xl sm:text-6xl reveal">Por qué elegir Lo De Andy</h2>
+    <div class="mt-12 grid md:grid-cols-3 gap-6">
+      <div class="reveal bg-white rounded-2xl p-8 shadow-sm border border-carbon/5">
+        <div class="w-12 h-12 rounded-full bg-brasa/15 text-brasa grid place-items-center text-2xl mb-5">🔥</div>
+        <h3 class="font-titulo text-2xl uppercase">Atendido por su dueño</h3>
+        <p class="mt-3 text-carbon/70">Trato directo, cálido y sin intermediarios.</p>
+      </div>
+      <div class="reveal bg-white rounded-2xl p-8 shadow-sm border border-carbon/5">
+        <div class="w-12 h-12 rounded-full bg-oro/20 text-oro grid place-items-center text-2xl mb-5">📍</div>
+        <h3 class="font-titulo text-2xl uppercase">Ubicación clave</h3>
+        <p class="mt-3 text-carbon/70">Sobre Av. Acoyte al 900, ideal después de pasear por Parque Centenario.</p>
+      </div>
+      <div class="reveal bg-white rounded-2xl p-8 shadow-sm border border-carbon/5">
+        <div class="w-12 h-12 rounded-full bg-brasa/15 text-brasa grid place-items-center text-2xl mb-5">🛵</div>
+        <h3 class="font-titulo text-2xl uppercase">Salón, Take Away y Delivery</h3>
+        <p class="mt-3 text-carbon/70">Pedís directo por WhatsApp sin comisiones de apps.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section id="ubicacion" class="bg-carbon py-20 sm:py-28">
+  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-10 items-center">
+    <div class="reveal">
+      <p class="text-brasa font-semibold tracking-[.2em] text-xs mb-3">UBICACIÓN Y CONTACTO</p>
+      <h2 class="font-titulo font-bold uppercase text-4xl sm:text-6xl">Te esperamos en <span class="text-oro">Acoyte</span></h2>
+      <ul class="mt-8 space-y-5 text-lg">
+        <li><span class="block text-xs tracking-widest text-oro font-semibold">DIRECCIÓN</span>Av. Acoyte 961, Caballito, CABA</li>
+        <li><span class="block text-xs tracking-widest text-oro font-semibold">INSTAGRAM</span><a href="https://instagram.com/parrillalodeandy" target="_blank" rel="noopener" class="hover:text-brasa">@parrillalodeandy</a></li>
+        <li><span class="block text-xs tracking-widest text-oro font-semibold">WHATSAPP DIRECTO</span><a href="https://wa.me/5491154685794" target="_blank" rel="noopener" class="hover:text-brasa">+54 9 11 5468-5794</a></li>
+      </ul>
+      <a href="https://wa.me/5491154685794?text=Hola%20Andy,%20quiero%20hacer%20un%20pedido%20/%20reserva" target="_blank" rel="noopener" class="inline-block mt-9 bg-brasa hover:bg-oro text-carbon font-bold px-8 py-4 rounded-full transition">Pedir o Reservar</a>
+    </div>
+    <div class="reveal rounded-2xl overflow-hidden border border-white/10 h-80 md:h-96 bg-humo">
+      <iframe title="Mapa Parrilla Lo De Andy" class="w-full h-full" loading="lazy" style="border:0;filter:grayscale(.4) contrast(1.05)" src="https://www.google.com/maps?q=Av.+Acoyte+961,+Caballito,+Buenos+Aires&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-white/10 py-8 text-center text-sm text-crema/50">
+  © <span id="y"></span> Parrilla Lo De Andy · Av. Acoyte 961, Caballito, Buenos Aires
+</footer>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/5491154685794?text=Hola%20Andy,%20quiero%20hacer%20un%20pedido%20/%20reserva" target="_blank" rel="noopener" aria-label="WhatsApp" class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#25D366] grid place-items-center shadow-xl shadow-black/50 hover:scale-110 transition">
+  <svg width="30" height="30" viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11 19.8L3 29l6.4-2A13 13 0 1 0 16 3zm0 23.7c-2 0-3.900-.6-5.500-1.600l-.4-.2-3.800 1.200 1.200-3.700-.3-.4A10.700 10.700 0 1 1 16 26.700zm5.900-8c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.300-.2-.3 0-.5.100-.7l.5-.6c.2-.2.200-.3.300-.5.100-.2 0-.4 0-.6l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100 2.200.9 3 .9 4 .8.600-.1 1.900-.8 2.200-1.500.3-.8.300-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  const nav = document.getElementById('nav'), mm = document.getElementById('mobmenu');
+  const onScroll = () => nav.classList.toggle('bg-carbon/90', scrollY > 30) || nav.classList.toggle('backdrop-blur', scrollY > 30);
+  addEventListener('scroll', onScroll); onScroll();
+  document.getElementById('burger').onclick = () => mm.classList.toggle('hidden');
+  mm.querySelectorAll('a').forEach(a => a.onclick = () => mm.classList.add('hidden'));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
